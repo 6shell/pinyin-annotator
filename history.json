@@ -1,6 +1,6 @@
 {
   "repository": "6shell/pinyin-annotator",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "points": [
     {
       "date": "2026-09-28",
@@ -268,6 +268,10 @@
     },
     {
       "date": "2026-12-04",
+      "stars": 0
+    },
+    {
+      "date": "2026-12-05",
       "stars": 0
     }
   ]
